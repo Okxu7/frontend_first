@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sample</title>
+ 
+ 
+</head>
+<body>
+  <!-- / Задача 2 
+
+    // через prompt - Користувач водить 3 числа. 
+    // З цих чисел знайти максимальне число і вивести будь яким повідомленням (console.log(), alert())
+    // Врахувати варіант рівності двох або трьох чисел і виводити окремим повідомленням за їх наявності   -->
+   
+ <script>     
+let Number1 = +prompt("Число 1");
+let Number2 = +prompt("Число 2");
+let Number3 = +prompt("Число 3"); 
+console.log(Number1);
+console.log(Number2);
+console.log(Number3);
+ // 5. Виконуємо логіку порівняння
+            if (Number1 === Number2 && Number2 === Number3) {
+                alert("Усі три числа рівні");
+            } else if (Number1 === Number2 || Number1 === Number3 || Number2=== Number3) {
+                alert("Є однакові числа");
+            }  
+// Знаходимо максимум в один рядок
+let result = Math.max(Number1 , Number2 , Number3);
+console.log(result)
+alert("Найбільше число: " + result); 
+ // --------------------------2 варіант-------------------------------
+  
+               // перевірка на валідне введення// ----------------------------------- 
+
+// 1. Отримуємо дані (зберігаємо як рядки спочатку, щоб працював .trim)
+    let str1 = prompt("Число 1");
+    let str2 = prompt("Число 2");
+    let str3 = prompt("Число 3");
+
+    // 2. Перевіряємо: чи не натиснуто "Скасувати" і чи не порожні поля
+    if (str1 === null || str2 === null || str3 === null) {
+        alert("Ви скасували введення.");
+    } else if (str1.trim() === "" || str2.trim() === "" || str3.trim() === "") {
+        alert("Помилка: одне з полів порожнє!");
+    } else {
+        // 3. Перетворюємо на числа
+        let n1 = Number(str1);
+        let n2 = Number(str2);
+        let n3 = Number(str3);
+
+        // 4. Перевіряємо, чи це дійсно числа (не NaN)
+        if (isNaN(n1) || isNaN(n2) || isNaN(n3)) {
+            alert("Помилка: ви ввели текст замість числа!");
+        } else {
+            // 5. Виконуємо логіку порівняння
+            if (n1 === n2 && n2 === n3) {
+                alert("Усі три числа рівні");
+            } else if (n1 === n2 || n1 === n3 || n2 === n3) {
+                alert("Є однакові числа");
+            }
+
+            // 6. Знаходимо максимум
+            let result = Math.max(n1, n2, n3);
+            console.log("Введені числа:", n1, n2, n3);
+            alert("Найбільше число: " + result);
+        }
+    }
+ </script>
+</body>
+</html>

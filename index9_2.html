@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sample</title>
+    <style>
+        /*container tag name*/
+        table {
+            width: 1000px;
+            border: 1px solid #000;   
+        }
+   
+        td, tr {
+             border: 1px solid #000; 
+        }
+        .header {
+            text-align: center;
+        }
+
+        .content {
+            width: 70%;
+        }
+
+        .r-sidebar {
+            width: 30%;
+        }
+tfoot {
+    text-align: center;
+}
+    </style>
+ 
+</head>
+<body>
+    <script>
+   // Задача 9
+    // Мається масив чисел наприклад [-3, 5] або [2,9], потрібно заповнити пропущені значення між цими числами, тобто:
+    // Результат [-3,-2,-1,0,1,2,3,4,5], [2,3,4,5,6,7,8,9]; 
+    // (Відображати дані можна будь якому вам зручному вигляді)
+    // 9.1 Пропишіть вивід тексту при випадку якщо перше значення більше другого і код не працює
+
+    // 9.2 Прибравши реалізацію опису пункту (9.1) вище. пропишіть логіку на обидва варіанти получення чисел, в випадку [4, -1] результатом буде 4,3,2,1,0,-1 (можна прописати навпаки -1,0,1,2,3,4)
+
+
+function pushParam(param1, param2) {
+    let arr1 = []; // створюємо порожній масив
+if (param1 < param2) {
+for (let param = param1; param <= param2; param++) { 
+    arr1.push(param);  console.log(arr1);   
+    }
+    console.log('фунуція',arr1);   
+  return arr1;
+} 
+   
+
+    // } else {
+     if (param1 >param2) { 
+   
+    for (let param = param2; param <= param1; param++) { 
+    arr1.push(param);  
+    console.log('формування масиву',arr1);   
+    }
+       console.log('масив',arr1); 
+    arr1.reverse();
+    console.log('фасив навпаки',arr1 ); 
+     alert('перше значення більше другого '); 
+  return console.log('фасив навпаки' ,arr1 ); }
+}  
+pushParam(13,6);
+ pushParam(3,6);
+// pushParam(23,46);
+</script>
+</body>
+ 
+
+</html>

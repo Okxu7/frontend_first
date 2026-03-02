@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sample</title> 
+</head>
+<body>
+<!--     -->
+
+ 
+<script>
+ // Задача 5
+    // Написати ФУНКЦІЮ котра приймає три параметри(ім'я, прізвище, вік) та повертає такий текст: Це "Прізвище" "Ім'я" йому/їй "кількість років" років.
+    // Спосіб відображення повідомлення на ваш розсуд
+    // greating('Іванов', 'Петро', '25')   Результат: Це Іванов Петро йому/їй 25 років.
+    // greating('Сидорова', 'Анна', '17')  Результат: Це Сидорова Анна йому/їй 17 років.
+
+function  greating(...params) {
+ 
+    let a1 =  params[1];
+    console.log(a1);
+     let a2 =  params[2];
+    console.log(a2);
+     let a3 =  params[0];
+    console.log(a3);    
+   alert(`Це ${a1} ${a2} ${a3}`); 
+    console.log(a1,a2,a3)
+   return a1,a2,a3; 
+} 
+let result = greating( 'Сидорова', 'Анна', '17'); 
+
+</script>
+</body>
+</html>

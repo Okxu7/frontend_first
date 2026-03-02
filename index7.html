@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sample</title>
+ 
+</head>
+<body>
+
+    <script> 
+     // Задача 7
+    // Написати ФУНКЦІЮ в котру можливо передати будь яку кількість чисел і ця фукція повертає суму цих чисел
+    // Все те саме, просто з множенням (пам'ятаємо, що рузультат обнулиться якщо помножити на нуль), в такому випадку програма нуль має ігнорувати і не перетворювати результат в 0
+   // f(2,3,0,4,0)
+    // 24
+    // або
+    // f([2,3,0,4,0])
+    // 24 
+    function sumAll(...params) {  //оператор ...params (rest parameters
+    console.log (params);
+    let sum = 0; // Початкове значення суми
+    
+    for (let num of params) {
+        sum += num; // Додаємо кожне число до загальної суми
+    }
+     console.log ( sum);
+    return sum; // Повертаємо результат
+    }
+  let result1 = sumAll(2,3,0,4,0,2,3,0,4,0);
+  console.log(result1);
+
+   sumAll(2,3,0,4,0) ;
+//-------------------------------------------
+ 
+ function multiplyIgnoreZero(...params) {
+    console.log(params);
+    let resultMultiply = 1;// шоб не було множення на 0     
+    let foundValidNumber = false; // "Прапорець": чи було число != 0
+    for (let num of params) {
+        if (num === 0) {
+            continue; // Ігноруємо нуль і переходимо до наступного числа           
+         }   
+
+         resultMultiply *= num;  
+         console.log("проміжний результат",  resultMultiply );         
+         foundValidNumber = true;       
+    }  
+    // Якщо передали лише нулі або нічого, повертаємо 0, інакше результат
+    return foundValidNumber ?  resultMultiply : 0;
+}
+let a =  (multiplyIgnoreZero(2, 0, 5, 0, 3));
+console.log(a); // Виведе 30 (2 * 5 * 3)
+ console.log(multiplyIgnoreZero(0, 0));        // Виведе 0
+  console.log(multiplyIgnoreZero( ));          // Виведе 0   
+</script>
+</body>
+</html>

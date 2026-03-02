@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sample</title>
+  
+</head>
+<body>
+     <script>"use strict";
+    
+    // мається масив купюр [1,2,5,10,50,100,200,500], 
+    // зтворити функцію котра від суми поверне відповідь з найменшою кількістю купюр
+    // Наприклад: 
+    // 1958
+    // // {500: 3, 200: 2, 50: 1, 5: 1, 2: 1, 1: 1}
+
+    // 741
+    // // {500: 1, 200: 1, 10: 4, 1: 1}
+
+    // 123
+    // // {50: 2, 10: 2, 2: 1, 1: 1}
+
+
+let Sum = 2045;
+ let Rest;Rest = Sum;
+ 
+ 
+// 1. Оператор Math.trunc() (Рекомендовано)
+// Найсучасніший і найчіткіший спосіб. Він просто відкидає дробову частину, залишаючи лише цілу.
+
+
+let array = [];
+console.log('створено масив',array);
+
+let result1 = Math.trunc(Sum/500);//ціле число від ділення
+console.log('по 500 - шт:',result1 );//    4
+
+let newlong = array.push(result1 ); // l//  array.push(result1): цей метод додає значення result1 у кінець масиву. Але головне: він повертає нову довжину масиву (число).
+ console.log('довжина масиву', newlong ); //1
+// array[0] =  array.push(result1)   результат (нова довжина)   записується   в нульовий індекс масиву. тобто array[0] =  1
+ 
+console.log(newlong + '-й елемент нового масиву= ', array[newlong -1]); 
+console.log('  новий масив:', array);
+ 
+ Rest =  Rest - 500*result1;
+  console.log('залишилась сума:',Rest);
+
+//   --------------------------------------------------------------
+ console.log('нова купюра');
+ let result2 = Math.trunc(Rest/200);  //ціле число від ділення
+  console.log('по 200 - шт:',result2 );
+newlong = array.push(result2 );
+  console.log('довжина масиву', newlong ); //2
+    console.log('2-й елемент нового масиву:', array);
+  Rest = Rest - 200*result2;
+   console.log('залишилась сума:',Rest)
+//   --------------------------------------------------------------
+ console.log('нова купюра');
+  let result3 = Math.trunc(Rest/100);//ціле число від ділення
+  console.log('по 100 - шт:',result3 );
+newlong = array.push(result3 );
+  console.log('довжина масиву', newlong ); //2
+    console.log('3-й елемент нового масиву:', array);
+  Rest = Rest - 100*result2;
+   console.log('залишилась сума:',Rest)
+//   --------------------------------------------------------------
+ console.log('нова купюра');
+  let result4 = Math.trunc(Rest/50);  //ціле число від ділення
+  console.log('по 50 - шт:',result4 );
+newlong = array.push(result4 );
+  console.log('довжина масиву', newlong ); //2
+    console.log('4-й елемент нового масиву:', array);
+  Rest = Rest - 50*result4;
+   console.log('залишилась сума:',Rest)
+ 
+//   --------------------------------------------------------------
+ console.log('нова купюра');
+  let result5 = Math.trunc(Rest/10);  //ціле число від ділення
+  console.log('по 10 - шт:',result5 );
+newlong = array.push(result5 );
+  console.log('довжина масиву', newlong ); //2
+    console.log('5-й елемент нового масиву:', array);
+  Rest = Rest - 10*result5;
+   console.log('залишилась сума:',Rest)
+//   --------------------------------------------------------------
+ console.log('нова купюра');
+  let result6 = Math.trunc(Rest/5);  //ціле число від ділення
+  console.log('по 5 - шт:',result6 );
+newlong = array.push(result6 );
+  console.log('довжина масиву', newlong ); //2
+    console.log('6-й елемент нового масиву:', array);
+  Rest = Rest - 5*result6;
+   console.log('залишилась сума:',Rest)
+
+//   --------------------------------------------------------------
+ console.log('нова купюра');
+  let result7 = Math.trunc(Rest/2);  //ціле число від ділення
+  console.log('по 2- шт:',result7 );
+newlong = array.push(result7 );
+  console.log('довжина масиву', newlong ); //2
+    console.log('5-й елемент нового масиву:', array);
+  Rest = Rest - 2*result7;
+   console.log('залишилась сума:',Rest)
+
+//   --------------------------------------------------------------
+ console.log('нова купюра');
+  let result8 = Math.trunc(Rest/1);  //ціле число від ділення
+  console.log('по 1  - шт:',result8 );
+newlong = array.push(result8 );
+  console.log('довжина масиву', newlong ); //2
+    console.log('8-й елемент нового масиву:', array);
+  Rest = Rest - 1*result8;
+   console.log('залишилась сума:',Rest)
+
+  console.log(' 500:',array[0],  '/ 200:',array[1],   '  /100:',array[2],   ' /50:',array[3], ' /10:',array[4],
+  '/ 5:',array[5], '/ 2:',array[6], '/ 1:',array[7], )
+     </script>
+</body>
+ 
+
+</html>

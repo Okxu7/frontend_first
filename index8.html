@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sample</title> 
+</head>
+<body>
+    <script>
+        
+    // Написати ФУНКЦІЮ, котра отримує на вході два числа
+    // Якщо обидва числа парні - функція повертає їх добуток
+    // Якщо обидва числа НЕ парні - функція повертає їх суму
+    // Якщо одно з чисел парне, а друге непарне - функція повертає це непарне число!
+
+    // Приклад:👇
+    // f(2,6); // 2 * 6 = 12
+    // f(3,5); // 3 + 5 = 8
+    // f(7,2); // 7
+    // f(8,5); // 5
+
+ function name(param1,param2) {
+//Використовується оператор % (modulo), який повертає остачу від ділення.
+ 
+ if (param1 % 2 === 0 &&  param2 % 2 === 0  )
+ {
+ let Resuit1 =  param1*param2 ; 
+   console.log(Resuit1);
+ return Resuit1;
+}
+
+if (param1 % 2 !== 0 &&  param2 % 2 !== 0  )
+ {
+let Resuit2  =  param1+param2 ;  
+ return Resuit2;
+} 
+
+  else {
+        if (param1 % 2 === 0   ) {console.log(param2);
+        return param2;
+        } else {console.log(param1);
+        return param1;
+       }
+       }
+}
+ 
+ let Result =  name(6,2);
+ alert(Result );
+  Result = name(61,-21);
+ alert(Result );
+ Result = name(6,-21);
+ alert(Result );
+  Result = name(-29,6);
+ alert(Result );
+ 
+  Result =  name(0,0);
+  alert(Result );
+ Result =  name(); 
+    alert(Result); // ? alert показує NAN,  а console нічого
+ Result =  name(0); 
+  alert(Result );
+    </script>
+     
+</body>
+</html>

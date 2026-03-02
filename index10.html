@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sample</title>
+  
+</head>
+<body>
+     <script>
+
+      
+    // Числа Фібоначі
+    // Написати логіку котра буде рахувати і виводити результат по формулі
+    // 11 = 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89 = 89;  
+   
+// Суть формули чисел Фібоначі
+// Кожне нове число дорівнює сумі двох попередніх:
+let n = 11;
+let arr = [];
+arr[0] = 0;
+arr[1] = 1;
+ for (let index = 2; index <= n; index++) {
+    arr[index] = arr[index-2] + arr[index -1];   
+//  Показати останній елемент посдідовності
+    console.log(arr);    
+    console.log(arr.at(-1));  // метод .at() .at(-1) бере останній елемент  .at(-2) - передостанній
+// Через length - 1
+      console.log(arr[arr.length - 1]);  
+    } 
+     </script>
+</body>
+ 
+
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sample</title>
+    
+ 
+</head>
+<body>
+     <script>
+// Задача 9
+    // Мається масив чисел наприклад [-3, 5] або [2,9], потрібно заповнити пропущені значення між цими числами, тобто:
+    // Результат [-3,-2,-1,0,1,2,3,4,5], [2,3,4,5,6,7,8,9]; 
+    // (Відображати дані можна будь якому вам зручному вигляді)
+    // 9.1 Пропишіть вивід тексту при випадку якщо перше значення більше другого і код не працює
+
+    // 9.2 Прибравши реалізацію опису пункту (9.1) вище. пропишіть логіку на обидва варіанти получення чисел, в випадку [4, -1] результатом буде 4,3,2,1,0,-1 (можна прописати навпаки -1,0,1,2,3,4)
+    let arr = [-3, 5];
+   let arr1 = []; // створюємо порожній масив
+if (arr[0] >arr[1]) {
+alert('перше значення більше другого і код не працює');
+}
+     //for (let index = 0; index < array.length; index++) {
+     // const element = array[index];}
+    for (let param = arr[0]; param <= arr[1]; param++) { 
+    arr1.push(param);  
+    }
+    console.log(arr1);
+
+    // ------------фунуція наповнення масиву------------------
+
+function pushParam(param1, param2) {
+    let arr1 = []; // створюємо порожній масив
+if (param1 > param2) {
+alert('перше значення більше другого і код не працює');
+}
+     //for (let index = 0; index < array.length; index++) {
+     // const element = array[index];}
+    for (let param = param1; param <= param2; param++) { 
+    arr1.push(param);  console.log(arr1);   
+    }
+    console.log('фунуція',arr1);   
+  return arr1;
+}
+pushParam(3,6);
+pushParam(3,6);
+pushParam(23,46);
+
+</script>
+</body>
+</html>
